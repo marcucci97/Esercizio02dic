@@ -30,6 +30,7 @@ public class Data {
                 break;
             default: // numero immesso non valido
                 System.out.println("Numero inserito incorretto!");
+                
         }
 
     }

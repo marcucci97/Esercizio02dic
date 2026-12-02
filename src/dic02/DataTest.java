@@ -6,6 +6,7 @@ public class DataTest {
 	       Data miaData = new Data();
 	        miaData.giorno = 4;			
 	        miaData.mostraGiorno();
+	        
 		}
 
 	}
